@@ -1,0 +1,677 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexya — Infraestrutura Digital de Elite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+    <div id="loader">
+        <div class="scan-line"></div>
+        <div class="hud hud-top-left">NEXYA_OS // V.2.0.4</div>
+        <div class="hud hud-bottom-left">SYS_CORE // ENCRYPTED</div>
+        <div class="hud hud-bottom-right">STATUS // AWAITING_CMD</div>
+
+        <div class="loader-content">
+            <div id="boot-text" class="boot-sequence">INITIALIZING...</div>
+            <div class="loader-brand shimmer-text">NEXYA</div>
+            <button id="start-btn" class="init-btn" style="opacity: 0; pointer-events: none; transform: translateY(10px);">
+                <span class="shimmer-btn-text">[ INICIAR ]</span>
+            </button>
+        </div>
+    </div>
+
+    <nav id="nav">
+        <div class="container nav-wrapper">
+            <a class="logo" href="#">Nexya</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#o-que-e">Infraestrutura</a></li>
+                <li><a href="#por-que">Vantagens</a></li>
+                <li><a href="#portfolio">Projetos</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#manutencao">Suporte</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li class="mobile-only"><a href="https://wa.me/5541999999999" class="nav-cta btn-click" target="_blank">Falar com especialista</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="https://wa.me/5541999999999" class="nav-cta desktop-only btn-click" target="_blank">Falar com especialista</a>
+                <button class="hamburger btn-click" id="hamburger" aria-label="Abrir Menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container center">
+            <div class="hero-tag reveal">
+                <div class="pulse-dot"></div>
+                Disponível para novos projetos
+            </div>
+            <h1 class="hero-title reveal d1">
+                <span class="shimmer-text">Engenharia Digital</span><br>
+                <span class="shimmer-text">Premium para Marcas</span><br>
+                <span class="shimmer-text">que Exigem o Topo.</span>
+            </h1>
+            <p class="hero-sub reveal d2">Não fazemos "sitezinhos". Construímos ativos digitais com arquitetura sólida, velocidade extrema e foco absoluto em autoridade para esmagar a sua concorrência.</p>
+            <div class="hero-actions reveal d3">
+                <a href="https://wa.me/5541999999999" class="btn-primary btn-click" target="_blank">
+                    <span class="shimmer-btn-text">Quero Escalar Minha Marca</span>
+                </a>
+                <a href="#portfolio" class="btn-secondary btn-click">Explorar Portfólio</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="o-que-e" class="bg-darker">
+        <div class="container">
+            <div class="split-layout reveal">
+                <div class="split-left">
+                    <div class="slabel">O Fundamento</div>
+                    <h2 class="stitle shimmer-text">O seu maior<br>ativo digital.</h2>
+                </div>
+                <div class="split-right">
+                    <p class="text-large">Um projeto nosso não é um panfleto online. É a <strong>sede própria e blindada da sua empresa na internet</strong>. É o único ecossistema onde você dita as regras, controla o design e não depende de terceiros.</p>
+                    <p class="text-medium">Redes sociais são terrenos alugados. Se a plataforma cair ou o algoritmo mudar amanhã, sua empresa desaparece? Uma infraestrutura digital bem construída trabalha 24h por dia, 7 dias por semana, captando clientes qualificados de forma automática.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="por-que" class="section-matrix">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Vantagem Competitiva</div>
+                <h2 class="stitle shimmer-text">Por que o mercado exige<br>esse posicionamento?</h2>
+            </div>
+
+            <div class="matrix-grid reveal d1">
+
+                <div class="matrix-card">
+                    <div class="m-corner"></div>
+                    <div class="m-head">
+                        <span class="m-code">SYS.01</span>
+                    </div>
+                    <h3 class="m-title">Autoridade Inquestionável</h3>
+                    <p class="m-desc">O cliente de alto poder aquisitivo julga seu negócio pela sua presença. Uma estrutura premium transmite a confiança exata para você cobrar mais caro e fechar contratos High-Ticket sem objeções.</p>
+                </div>
+
+                <div class="matrix-card highlight-matrix span-2">
+                    <div class="m-noise"></div>
+                    <div class="m-corner"></div>
+                    <div class="m-head">
+                        <span class="m-code">SYS.02</span>
+                        <div class="m-status"><span class="m-blink"></span> MOTOR DE BUSCA ATIVO</div>
+                    </div>
+                    <h3 class="m-title">Dominação Orgânica (Google)</h3>
+                    <p class="m-desc">Tráfego pago custa caro e some quando o dinheiro acaba. Codificamos sua infraestrutura com as diretrizes mais rígidas de SEO, transformando seu domínio numa máquina de atrair clientes ocultos que pesquisam pelo seu serviço todos os dias.</p>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="m-corner"></div>
+                    <div class="m-head">
+                        <span class="m-code">SYS.03</span>
+                    </div>
+                    <h3 class="m-title">A Máquina Não Dorme</h3>
+                    <p class="m-desc">Enquanto sua equipe descansa, seu ecossistema continua operando. Formulários dinâmicos e botões inteligentes captam dados e direcionam contatos quentes direto para o seu CRM ou WhatsApp.</p>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="m-corner"></div>
+                    <div class="m-head">
+                        <span class="m-code">SYS.04</span>
+                    </div>
+                    <h3 class="m-title">Controle Absoluto</h3>
+                    <p class="m-desc">Seu domínio, seus dados, suas regras. Sem bloqueios de conta, sem suspensões e sem mudanças de algoritmo destruindo suas vendas da noite pro dia.</p>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="m-corner"></div>
+                    <div class="m-head">
+                        <span class="m-code">SYS.05</span>
+                    </div>
+                    <h3 class="m-title">Escala Sem Limites</h3>
+                    <p class="m-desc">Construído com a mesma tecnologia usada pelas maiores empresas de tecnologia do mundo (React/Next.js), seu sistema suporta milhares de acessos sem travar ou sair do ar.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-stack">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Projetos</div>
+                <h2 class="stitle shimmer-text">Ecossistemas<br>Operacionais.</h2>
+            </div>
+
+            <div class="stack-wrapper">
+
+                <div class="stack-card reveal" style="top: 12vh;">
+                    <div class="stack-grid">
+                        <div class="stack-info">
+                            <div class="s-num">01 // SAAS</div>
+                            <h3 class="s-title">Bio Class</h3>
+                            <p class="s-desc">Infraestrutura educacional de alta latência e streaming fluido. Arquitetura desenhada para suportar milhares de acessos simultâneos sem gargalos.</p>
+                            <div class="s-tags">
+                                <span>React</span><span>Node.js</span><span>Cloudflare</span>
+                            </div>
+                            <a href="https://dracamilabioclass.com/" target="_blank" class="btn-titanium magnetic">Testar Plataforma ↗</a>
+                        </div>
+                        <div class="stack-visual">
+                            <div class="raw-frame">
+                                <div class="raw-bar">
+                                    <span class="raw-url">bioclass.nexya.cloud</span>
+                                    <span class="raw-status">LIVE</span>
+                                </div>
+                                <div class="iframe-container">
+                                    <div class="iframe-overlay"></div>
+                                    <iframe src="https://dracamilabioclass.com/" title="Bio Class"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-card reveal" style="top: 16vh;">
+                    <div class="stack-grid">
+                        <div class="stack-info">
+                            <div class="s-num">02 // LUXURY</div>
+                            <h3 class="s-title">Garagem Mendes</h3>
+                            <p class="s-desc">Posicionamento digital agressivo para o mercado automotivo premium. Estrutura voltada inteiramente para atração e conversão High-Ticket.</p>
+                            <div class="s-tags">
+                                <span>Next.js</span><span>GSAP</span><span>SEO Edge</span>
+                            </div>
+                            <a href="https://garagemmendes.com.br/" target="_blank" class="btn-titanium magnetic">Analisar Estrutura ↗</a>
+                        </div>
+                        <div class="stack-visual">
+                            <div class="raw-frame">
+                                <div class="raw-bar">
+                                    <span class="raw-url">garagemmendes.nexya.cloud</span>
+                                    <span class="raw-status">LIVE</span>
+                                </div>
+                                <div class="iframe-container">
+                                    <div class="iframe-overlay"></div>
+                                    <iframe src="https://garagemmendes.com.br/" title="Garagem Mendes"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-card reveal" style="top: 20vh;">
+                    <div class="stack-grid">
+                        <div class="stack-info">
+                            <div class="s-num">03 // HEALTH CRM</div>
+                            <h3 class="s-title">CliniGlow</h3>
+                            <p class="s-desc">Sistema de gestão sob medida para clínicas de estética. Integração brutal de agenda, prontuários e esteira de faturamento automático.</p>
+                            <div class="s-tags">
+                                <span>PostgreSQL</span><span>API Rest</span><span>Web App</span>
+                            </div>
+                            <a href="https://www.cliniglow.com.br/" target="_blank" class="btn-titanium magnetic">Acessar CRM ↗</a>
+                        </div>
+                        <div class="stack-visual">
+                            <div class="raw-frame">
+                                <div class="raw-bar">
+                                    <span class="raw-url">app.cliniglow.nexya.cloud</span>
+                                    <span class="raw-status">LIVE</span>
+                                </div>
+                                <div class="iframe-container">
+                                    <div class="iframe-overlay"></div>
+                                    <iframe src="https://www.cliniglow.com.br/" title="CliniGlow"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="planos">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Planos & Escopo</div>
+                <h2 class="stitle shimmer-text">Transparência absoluta<br>no investimento.</h2>
+                <p class="sdesc">Engenharia sob medida sem atalhos. Todos os planos incluem desenvolvimento manual, arquitetura limpa e foco total em conversão.</p>
+            </div>
+            <div class="plan-grid reveal d1">
+                <div class="plan-card">
+                    <div class="plan-head-wrap">
+                        <div class="plan-num">01 — Landing Page</div>
+                        <h3 class="plan-title">Plano Start</h3>
+                        <p class="plan-desc">Infraestrutura digital veloz focada em captar leads qualificados rapidamente via tráfego pago.</p>
+                    </div>
+                    <div class="plan-price"><span>A partir de R$</span> 1.800</div>
+                    <ul class="plan-list">
+                        <li>Página única (One Page) arquitetada para conversão.</li>
+                        <li>Design 100% responsivo, minimalista e direto.</li>
+                        <li>Conexão inteligente e rastreável para o WhatsApp.</li>
+                        <li>Infraestrutura leve para carregamento imediato.</li>
+                    </ul>
+                    <div class="plan-bonus">
+                        <strong>✦ Bônus:</strong> 1 Ano de Hospedagem + Domínio pagos por nós.
+                    </div>
+                    <a href="https://wa.me/5541999999999" class="btn-outline btn-click" target="_blank">Quero o Start</a>
+                </div>
+
+                <div class="plan-card-container">
+                    <div class="plan-badge">O Padrão Elite</div>
+                    <div class="plan-glow-wrapper">
+                        <div class="rotating-border"></div>
+                        <div class="plan-card-inner">
+                            <div class="plan-head-wrap">
+                                <div class="plan-num" style="color: #666;">02 — Site Institucional</div>
+                                <h3 class="plan-title">Plano Scale</h3>
+                                <p class="plan-desc">A verdadeira máquina de vendas orgânicas, otimizada com rastreamento avançado e liderança no Google.</p>
+                            </div>
+                            <div class="plan-price"><span>A partir de R$</span> 2.800</div>
+                            <ul class="plan-list">
+                                <li>Site corporativo de alta profundidade (até 5 páginas).</li>
+                                <li>Engenharia SEO Técnica Extrema (Core Web Vitals) para o Google.</li>
+                                <li>Instalação de Pixels (Meta/Google) para rastreio de anúncios.</li>
+                                <li>Animações fluidas, otimização WebP e Lazy Loading.</li>
+                            </ul>
+                            <div class="plan-bonus" style="border-color: #333; background: rgba(255,255,255,0.02);">
+                                <strong>✦ Bônus:</strong> 1 Ano de Hospedagem + Domínio pagos por nós.
+                            </div>
+                            <a href="https://wa.me/5541999999999" class="btn-primary w-100 btn-click" target="_blank">
+                                <span class="shimmer-btn-text">Escalar Operação</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-head-wrap">
+                        <div class="plan-num">03 — Para Organizar</div>
+                        <h3 class="plan-title">Sistemas Próprios</h3>
+                        <p class="plan-desc">Engenharia de software puro para gestão de dados da sua empresa, CRMs próprios e automações complexas.</p>
+                    </div>
+                    <div class="plan-price" style="font-size: 32px;">Sob Consulta</div>
+                    <ul class="plan-list">
+                        <li>Sistemas CRM e painéis desenvolvidos sob medida.</li>
+                        <li>Desenvolvimento Full-Stack absoluto (C#, Node.js, React).</li>
+                        <li>Integração total com gateways (Mercado Pago, Stripe).</li>
+                        <li>Automações sistêmicas via Webhooks e consumo de APIs.</li>
+                    </ul>
+                    <div class="plan-bonus" style="background: transparent; border: none; color: #555; text-align: left; padding: 0;">
+                        * Projetos avaliados rigorosamente após reunião técnica de viabilidade.
+                    </div>
+                    <a href="https://wa.me/5541999999999" class="btn-outline btn-click" target="_blank">Consultar Engenharia</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="estrutura" class="section-obsidian">
+        <div class="container">
+            <div class="obsidian-layout">
+
+                <div class="obsidian-info reveal d1">
+                    <div class="slabel" style="justify-content: flex-start;">Transparência Total</div>
+                    <h2 class="stitle shimmer-text" style="text-align: left; margin-bottom: 48px;">Onde estou<br>investindo?</h2>
+
+                    <div class="tech-spec-list">
+
+                        <div class="spec-item">
+                            <div class="spec-indicator"></div>
+                            <div class="spec-content">
+                                <h4>Landing Page / One Page</h4>
+                                <p>Design, publicação e conteúdo estratégico. Estrutura montada exatamente conforme o escopo aprovado.</p>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <div class="spec-indicator"></div>
+                            <div class="spec-content">
+                                <h4>Serviços de UX/UI Avançados</h4>
+                                <p>Micro animações, navegação intuitiva e padrões de interface que garantem experiência fluida e retenção.</p>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <div class="spec-indicator"></div>
+                            <div class="spec-content">
+                                <h4>Design Responsivo Absoluto</h4>
+                                <p>Adaptação perfeita para todos os dispositivos: desktop, tablet e mobile, sem comprometer a latência.</p>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <div class="spec-indicator"></div>
+                            <div class="spec-content">
+                                <h4>SEO Técnico e Indexação</h4>
+                                <p>Hierarquia de conteúdo, meta tags e URLs otimizadas nativamente para dominar a visibilidade no Google.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="obsidian-terminal reveal d2">
+                    <div class="obs-panel">
+
+                        <div class="obs-head">
+                            <div class="obs-secure">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                AMBIENTE SEGURO
+                            </div>
+                            <div class="obs-hash">ID: <span class="hash-code">NX-PAY</span></div>
+                        </div>
+
+                        <div class="obs-body">
+                            <h3 class="obs-title">Formas de Pagamento</h3>
+
+                            <div class="obs-options">
+
+                                <div class="obs-opt">
+                                    <div class="obs-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon><line x1="12" y1="22" x2="12" y2="15.5"></line><polyline points="22 8.5 12 15.5 2 8.5"></polyline><polyline points="2 15.5 12 8.5 22 15.5"></polyline><line x1="12" y1="2" x2="12" y2="8.5"></line></svg>
+                                    </div>
+                                    <div class="obs-details">
+                                        <strong>PIX </strong>
+                                        <span>50% de entrada / 50% na entrega.</span>
+                                    </div>
+                                </div>
+
+                                <div class="obs-opt">
+                                    <div class="obs-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                                    </div>
+                                    <div class="obs-details">
+                                        <strong>Cartão de Crédito</strong>
+                                        <span>Em até 12x (Juros da maquininha).</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="obs-footer">
+                            <div class="obs-seal">GARANTIA NEXYA</div>
+                            <p><strong>Garantia de Entrega:</strong>  50% para iniciar a engenharia e 50% apenas na entrega. O pagamento final só acontece quando o projeto estiver 100% finalizado, no ar e aprovado por você.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="cronograma" class="section-pipeline">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Metodologia Nexya</div>
+                <h2 class="stitle shimmer-text">Cronograma do seu Ativo Digital.</h2>
+            </div>
+
+            <div class="pipeline-grid reveal d1">
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">01</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 01</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Contrato e Sinal</h4>
+                        <p>Início formal mediante assinatura do contrato e liquidação do sinal (50%).</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">02</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 02</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Briefing e Coleta</h4>
+                        <p>Imersão estratégica no ecossistema do seu negócio para alinhar arquitetura e objetivos.</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">03</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 03</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Engenharia de Copy</h4>
+                        <p>Estruturação de conteúdo persuasivo, focado em conversão e retenção de tráfego.</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">04</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 04</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Design e UI</h4>
+                        <p>Desenvolvimento da interface visual seguindo os mais altos padrões de elite B2B.</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">05</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 05</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Auditoria e Ajustes</h4>
+                        <p>Apresentação do projeto em ambiente restrito para validação técnica e ajustes finos.</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+                <div class="pipe-card">
+                    <div class="pipe-bg-num">06</div>
+                    <div class="pipe-top">
+                        <span class="pipe-tag">FASE // 06</span>
+                        <div class="pipe-dot"></div>
+                    </div>
+                    <div class="pipe-content">
+                        <h4>Deploy e Handover</h4>
+                        <p>Liquidação final (50%), publicação oficial no domínio e entrega das chaves da operação.</p>
+                    </div>
+                    <div class="pipe-line"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="manutencao" class="bg-darker">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Design Dinâmico</div>
+                <h2 class="stitle shimmer-text">O seu ecossistema precisa<br>continuar respirando.</h2>
+                <p class="sdesc">O mercado muda rápido e o seu site precisa acompanhar. Nossos planos de atualização foram criados para garantir que sua vitrine digital nunca fique com informações velhas ou visual abandonado.</p>
+            </div>
+
+            <div class="maintenance-grid reveal d1">
+                <div class="m-card featured-m">
+                    <div class="m-badge">ACESSO VIP</div>
+                    <div class="m-head-fix">
+                        <h3 class="clean-title">Retainer Mensal</h3>
+                        <p>Tenha nossa agência como seu braço direito. Você foca em vender, e nós atualizamos o visual do seu site sempre que sua estratégia mudar.</p>
+                    </div>
+                    <div class="m-price">R$ 297<span>/mês</span></div>
+                    <ul class="m-list">
+                        <li><strong>Agilidade Comercial:</strong> Lançou um serviço novo ou mudou os preços? Atualizamos os textos e ofertas do site rapidamente.</li>
+                        <li><strong>Renovação Visual:</strong> Troca de banners, fotos da equipe, vídeos e ajuste de cores para o seu site estar sempre impecável.</li>
+                        <li><strong>Atendimento Direto:</strong> Sem robôs ou "abrir chamados". Você manda um áudio no nosso WhatsApp e a alteração é feita.</li>
+                        <li><strong>Prioridade Absoluta:</strong> Suas requisições de design furam a fila de projetos da nossa equipe de desenvolvimento.</li>
+                    </ul>
+                    <a href="https://wa.me/5541999999999" class="btn-primary w-100 btn-click" target="_blank">
+                        <span class="shimmer-btn-text">Assinar Manutenção Mensal</span>
+                    </a>
+                </div>
+
+                <div class="m-card">
+                    <div class="m-head-fix">
+                        <h3 class="clean-title">Manutenção Avulsa</h3>
+                        <div class="m-tag-avulsa">Sem Mensalidade</div>
+                        <p>Para quem prefere deixar o site estático e só nos acionar esporadicamente quando for extremamente necessário mudar algo.</p>
+                    </div>
+                    <div class="m-price">R$ 259<span>/hora técnica</span></div>
+                    <ul class="m-list">
+                        <li><strong>Manutenção por Acionamento:</strong> Atualizamos textos, cores e imagens do site sempre que você solicitar, pagando apenas pelo tempo trabalhado da nossa equipe.</li>
+                        <li><strong>Sob Orçamento:</strong> Ideal para empresas que alteram o site poucas vezes ao ano e preferem aprovar um orçamento a cada nova mudança de marketing.</li>
+                        <li><strong>Prazo Padrão:</strong> As suas alterações entram na nossa esteira normal de produção, acompanhando o tempo padrão de entrega da agência.</li>
+                    </ul>
+                    <a href="https://wa.me/5541999999999" class="btn-outline w-100 btn-click" target="_blank">Quero uma manutenção</a>
+                </div>
+            </div>
+
+            <div class="math-box reveal d2">
+                <div class="math-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                </div>
+                <div class="math-content">
+                    <h4 class="clean-title" style="font-size: 18px; margin-bottom: 8px;">A Escolha Lógica do Empresário:</h4>
+                    <p>Se a sua empresa decidir trocar as fotos da equipe e atualizar a tabela de preços dos serviços, no modelo avulso isso custará no mínimo <strong>R$ 518,00</strong> (2 horas técnicas). No plano <strong>Retainer Mensal (R$ 297/mês)</strong>, você tem a liberdade de ajustar o seu marketing, mudar cores e trocar imagens quando quiser, sem o peso de pagar taxas avulsas abusivas. É o plano para empresas que não ficam paradas no tempo.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="slabel">Respostas Diretas</div>
+                <h2 class="stitle shimmer-text">Dúvidas Frequentes.</h2>
+            </div>
+
+            <div class="faq-container reveal d1">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        O que significa "a primeira hospedagem é por nossa conta"?
+                        <span class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6" /></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-content-inner">
+                            <p>Todo projeto precisa de um servidor na internet para existir. Para retirar o atrito e ajudar no seu lançamento, a Nexya paga os custos do servidor e do domínio durante o primeiro ano. A partir do segundo ano, a taxa de renovação anual do servidor passa a ser sua responsabilidade, sendo paga diretamente à plataforma de hospedagem, independentemente do seu plano de suporte conosco.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Vocês usam templates do WordPress ou Elementor?
+                        <span class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6" /></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-content-inner">
+                            <p>Absolutamente não. Templates genéricos são pesados, lentos e fáceis de serem hackeados. Desenvolvemos sua plataforma do zero usando linguagens de programação de elite (como React e Next.js). Isso garante uma nota altíssima no Google, zero falhas de segurança e um design que os concorrentes não conseguem copiar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Qual o prazo médio de entrega para os projetos?
+                        <span class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6" /></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-content-inner">
+                            <p>O Plano Start (Landing Pages) leva em média de 7 a 15 dias úteis. O Plano Scale (Ecossistema Corporativo) entre 20 a 30 dias úteis. Projetos de Sistemas (CRMs Próprios) dependem exclusivamente da complexidade, sendo o cronograma definido detalhadamente após nossa reunião técnica de alinhamento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Minha marca vai aparecer automaticamente no Google?
+                        <span class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6" /></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-content-inner">
+                            <p>Sim. Toda nossa arquitetura (especialmente a partir do Plano Scale) é codificada com os fundamentos mais rígidos do SEO Técnico (Search Engine Optimization). Isso garante que o código do site permita ao algoritmo do Google ler, catalogar e impulsionar seu negócio nas pesquisas de forma orgânica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final" id="contato">
+        <div class="container center reveal">
+            <h2 class="stitle" style="font-size: clamp(40px, 7vw, 80px); letter-spacing: -3px; line-height: 1; margin-bottom: 24px;">
+                <span class="shimmer-text">Pronto para dominar</span><br>
+                <span class="shimmer-text">o seu mercado?</span>
+            </h2>
+            <p style="font-size: 18px; color: var(--text-muted); max-width: 600px; margin: 0 auto 48px; line-height: 1.6;">
+                Em uma rápida reunião de 15 minutos, mapeamos sua operação técnica e desenhamos a solução de engenharia exata para você escalar.
+            </p>
+            <a href="https://wa.me/5541999999999" class="btn-primary btn-click" style="padding: 24px 48px; font-size: 16px;" target="_blank">
+                <span class="shimmer-btn-text">Iniciar Projeto no WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="logo" href="#" style="font-size: 24px;">Nexya</a>
+                    <p class="fdesc" style="margin-top: 16px; color: var(--text-muted); font-size: 14px; max-width: 280px; line-height: 1.6;">Engenharia de software e web design de alta performance. Velocidade, conversão e resultados mensuráveis.</p>
+                </div>
+                <div>
+                    <div class="fcol-title">Mapa do Site</div>
+                    <ul class="flinks">
+                        <li><a href="#o-que-e">Infraestrutura</a></li>
+                        <li><a href="#por-que">Vantagens Competitivas</a></li>
+                        <li><a href="#portfolio">Projetos de Elite</a></li>
+                        <li><a href="#planos">Planos & Valores</a></li>
+                        <li><a href="#manutencao">Proteção VIP</a></li>
+                        <li><a href="#faq">Dúvidas Comuns (FAQ)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="fcol-title">Contato Direto</div>
+                    <ul class="flinks">
+                        <li><a href="https://wa.me/5541999999999" target="_blank">Conversar no WhatsApp</a></li>
+                        <li><a href="mailto:contato@nexya.com.br">contato@nexya.com.br</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="fbot">
+                <span>2026 Nexya. Todos os direitos reservados. </span>
+                <span>Engineered by Nexya</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
